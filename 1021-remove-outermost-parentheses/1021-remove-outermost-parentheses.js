@@ -60,13 +60,10 @@ class MyStack {
 
 var removeOuterParentheses = function(s) {
     const n = s.length
-    const groups = []
     const stack = new MyStack()
     let res = ""
-
-    // s = "(()())(())(()(()))"
-
     let group = ""
+
     for (let i = 0; i < n; i++) {
         if (stack.peek() === "(" && s[i] === ")") {
             group += s[i]
@@ -78,11 +75,9 @@ var removeOuterParentheses = function(s) {
 
         if (i !== 0 && stack.isEmpty()) {
             res += group.substring(1, group.length - 1)
-            groups.push(group)
             group = ""
         }
     }
 
-    // console.log(res)
     return res
 };
