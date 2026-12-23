@@ -24,6 +24,21 @@ var createGrid = function (m, n) {
         grid.push(line.join(""))
     }
 
+
+
     return grid
 }
+
+
+
+
+
+
+// . # # # # 
+// . # # # # 
+// . . . . . 
+
+// L
+
+
 
